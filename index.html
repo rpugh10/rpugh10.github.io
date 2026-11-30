@@ -85,63 +85,40 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-visual inventory" aria-hidden="true">
-                <div class="mini-window">
-                  <div class="window-bar">
-                    <i></i>
-                    <i></i>
-                    <i></i>
-                  </div>
-                  <div class="mock-row">
-                    <b></b>
-                    <span></span>
-                  </div>
-                  <div class="mock-row">
-                    <b></b>
-                    <span></span>
-                  </div>
-                  <div class="mock-row">
-                    <b></b>
-                    <span></span>
-                  </div>
-                </div>
-                <span class="visual-index">02</span>
+              <div class="project-visual inventory">
+                <img class="project-screenshot" src="assets/Project_Images/Inventory_Tracker.png" alt="Screenshot of the Inventory Tracker application" loading="lazy">
               </div>
               <div class="project-body">
                 <p class="project-state">Tech Stack: Java, Spring Boot, Docker, PostgreSQL</p>
                 <h3>Inventory Tracker</h3>
-                <p>● Built REST APIs with Spring Boot for inventory management, integrating a PostgreSQL database and authentication plus admin/staff authorization. <br><br>
-                   ● Debugged application and database issues, implementing validation logic and business rules to enforce inventory transaction integrity. <br><br>
-                   ● Created JUnit and Mockito unit tests to verify stock updates, reject insufficient-stock withdrawals, and prevent invalid transaction records when stock movements fail. <br><br>
-                   ● Containerized the Spring Boot application and PostgreSQL database using Docker Compose for consistent setup across environments.
+                <p> This is a backend application that tracks inventory transactions and stock levels. It records incoming stock, outgoing stock and inventory corrections. <br><br>
+                  ● Enforced stock integrity by rejecting withdrawals that exceed available inventory, validated with JUnit and
+                  Mockito tests covering initial stock, deductions, and rejections <br><br>
+                  ● Secured API endpoints for admin and staff roles by implementing Spring Security with stateless JWT
+                  authentication and BCrypt hashing <br><br>
+                  ● Containerized the Spring Boot app and PostgreSQL with Docker, reducing environment setup to one command
                   </p>
                 <a class="button primary" href="https://github.com/rpugh10/Inventory_Tracker" target="_blank">View repository <span aria-hidden="true">↗</span></a>
               </div>
             </article>
             <article class="project-card">
-              <div class="project-visual android" aria-hidden="true">
-                <div class="phone">
-                  <div class="phone-speaker">
-                  </div>
-                  <div class="phone-block">
-                  </div>
-                  <div class="phone-line">
-                  </div>
-                  <div class="phone-line">
-                  </div>
-                  <div class="phone-button">
-                  </div>
-                </div>
-                <span class="visual-index">03</span>
+              <div class="project-visual gaming">
+                <img class="project-screenshot" src="assets/Project_Images/TRU_Gaming_Club.png" alt="Screenshot of the TRU Gaming Club website" loading="lazy">
               </div>
               <div class="project-body">
-                <p class="project-state">Tech Stack: HTML, CSS, JavaScript, Python, Spring Boot, MySQL</p>
-                <h3>UFC Predictor</h3>
-                <p>● Developed a full-stack web application that predicts which fighter will win and the confidence in that prediction. <br><br>
-                   ● Utilized MySQL for data storage, SpringBoot for a RESTful API backend, and HTML, CSS, and JS for the frontend. <br><br>
-                   ● Used Python to read fighter data from Kaggle and make predictions
+                <p class="project-state">Tech Stack: HTML, Bootstrap, JavaScript, PHP, jQuery, MySQL</p>
+                <h3>TRU Gaming Site</h3>
+                <p> A secure web application that manages club members, gaming events, and user accounts. <br><br>
+                  ● Built live event search by name or game title without page reloads, using jQuery to render results from a fetch()
+                    call to a PHP endpoint
+                    <br><br>        
+                    ● Prevented double-booking of the last event spot by locking the event row and enforcing a unique member/event
+                    constraint
+                    <br><br>
+                    ● Streamlined account setup submission by 50%, saving login and profile records together in a single MySQL
+                    transaction with PHP password hashing
                   </p>
-                 <a class="button primary" href="https://github.com/rpugh10/ufc_predictor" target="_blank">View repository <span aria-hidden="true">↗</span></a>
+                 <a class="button primary" href="https://github.com/rpugh10/TRU_Gaming_Website" target="_blank">View repository <span aria-hidden="true">↗</span></a>
               </div>
             </article>
             <article class="project-card">
